@@ -1,0 +1,28 @@
+# Codessa Nest .gitignore
+/node_modules/
+/dist/
+.env
+*.log
+.idea/
+.vscode/
+.DS_Store
+ROADMAP-interno.md
+
+# Node.js
+node_modules/
+dist/
+
+# Ambiente
+.env
+
+# Logs
+*.log
+
+# IDE/config
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
+ehthumbs.db
